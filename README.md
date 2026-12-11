@@ -1,4 +1,5 @@
-### <div align="center">👋 Software Architect & Engineer</div>
+### <div align="center">👋 Software Architect & Framework Developer</div>
+* Framework Developer
 * Backend Engineer
 * Server Developer
 * Game Server Developer
@@ -14,7 +15,15 @@
 
 ![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/-MariaDB-003545?logo=mariadb&logoColor=white)
+![Oracle](https://img.shields.io/badge/-Oracle-F80000?logo=oracle&logoColor=white)
+![IBM Db2](https://img.shields.io/badge/-IBM%20Db2-052FAD?logo=ibm&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/-Redis-red?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/-Apache%20Kafka-231F20?logo=apachekafka&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-FF9900?logo=amazonwebservices&logoColor=white)
 
 ![Spring](https://img.shields.io/badge/Spring-6DB33F.svg?&flat&logo=Spring&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?logo=spring%20boot&logoColor=white)
@@ -22,6 +31,23 @@
 ![Spring Data JPA](https://img.shields.io/badge/-Spring%20Data%20JPA-6DB33F?)
 ![Spring Batch](https://img.shields.io/badge/-Spring%20Batch-6DB33F)
 ![Spring Security](https://img.shields.io/badge/-Spring%20Security-6DB33F)
+![Spring Cloud](https://img.shields.io/badge/-Spring%20Cloud-6DB33F)
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
+![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?logo=vuedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white)
+![Vite](https://img.shields.io/badge/-Vite-646CFF?logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+
+![Claude](https://img.shields.io/badge/-Claude-D97757?logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757?logo=claude&logoColor=white)
+![MCP](https://img.shields.io/badge/-MCP-000000?logo=modelcontextprotocol&logoColor=white)
+
+### 🌱 Open Source
+
+* [**PrimeVue**](https://github.com/primefaces/primevue) Contributor
 
 <br/>
 
