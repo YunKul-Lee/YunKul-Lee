@@ -1,4 +1,8 @@
 ### <div align="center">👋 Software Architect & Framework Developer</div>
+
+Java/Spring 기반 엔터프라이즈 시스템과 사내 프레임워크를 설계합니다.
+요즘은 AI 에이전트와 함께 일하는 개발 방식과 개발자 도구를 만들고 있어요.
+
 * Framework Developer
 * Backend Engineer
 * Server Developer
