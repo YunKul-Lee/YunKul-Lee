@@ -23,16 +23,16 @@ Java/Spring 기반 엔터프라이즈 시스템과 사내 프레임워크를 설
 ![Oracle](https://img.shields.io/badge/-Oracle-F80000?logo=oracle&logoColor=white)
 ![IBM Db2](https://img.shields.io/badge/-IBM%20Db2-052FAD?logo=ibm&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-red?style=flat-square&logo=redis&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/-Apache%20Kafka-231F20?logo=apachekafka&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-FF9900?logo=amazonwebservices&logoColor=white)
 
-![Spring](https://img.shields.io/badge/Spring-6DB33F.svg?&flat&logo=Spring&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?logo=spring%20boot&logoColor=white)
+![Spring](https://img.shields.io/badge/-Spring-6DB33F?logo=spring&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?logo=springboot&logoColor=white)
 ![Spring MVC](https://img.shields.io/badge/-Spring%20MVC-6DB33F)
-![Spring Data JPA](https://img.shields.io/badge/-Spring%20Data%20JPA-6DB33F?)
+![Spring Data JPA](https://img.shields.io/badge/-Spring%20Data%20JPA-6DB33F)
 ![Spring Batch](https://img.shields.io/badge/-Spring%20Batch-6DB33F)
 ![Spring Security](https://img.shields.io/badge/-Spring%20Security-6DB33F)
 ![Spring Cloud](https://img.shields.io/badge/-Spring%20Cloud-6DB33F)
@@ -54,18 +54,3 @@ Java/Spring 기반 엔터프라이즈 시스템과 사내 프레임워크를 설
 * [**PrimeVue**](https://github.com/primefaces/primevue) Contributor
 
 <br/>
-
-<!--
-**YunKul-Lee/YunKul-Lee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
